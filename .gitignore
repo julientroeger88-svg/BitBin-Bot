@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+logs/
+config.json
+instances.json
+actions.json
+timeline_events.json
