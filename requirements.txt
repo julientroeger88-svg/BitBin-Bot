@@ -1,0 +1,3 @@
+# BitBin Bot — MuMu Player Multi-Instance Manager
+# No external dependencies required — uses Python standard library only.
+# Python 3.8+ with tkinter is required.
